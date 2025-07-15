@@ -8,6 +8,9 @@ You may also take note that server owners need to add your json file names into 
 
 Here's the layout template for your json file. You'll have to keep reading to learn about what's optional, what the options are, and whatnot.
 
+## Adding your callout to fivepd-json's callouts website
+Fork: https://github.com/mega-group/fivepd-json/tree/gh-pages -> edit the callouts.json to include your callout (downloadURL, name, etc) then submit a pull request and wait! We supplied this in-case large websites fail to submit or recognize your callouts as acceptable to be on their website.
+
 # JSON Layout
 
 ```json

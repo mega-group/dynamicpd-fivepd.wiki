@@ -33,11 +33,11 @@ Here's the layout template for your json file. You'll have to keep reading to le
     // Add more if needed
   ],
 
-  "pedModel": "",
-  "weapon": "",
-  "behavior": "",
-  "vehicleModel": "",
-  "heading": 0.0,
+  "pedModel": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
+  "weapon": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
+  "behavior": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
+  "vehicleModel": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
+  "heading": 0.0, // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
 
   "suspects": [
     {
@@ -61,3 +61,6 @@ Here's the layout template for your json file. You'll have to keep reading to le
   ]
 }
 ```
+This will change as fivepd-json gets more features
+
+Changes to fivepd-json may also break callouts so keep that in mind.

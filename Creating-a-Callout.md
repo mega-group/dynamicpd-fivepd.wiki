@@ -18,6 +18,7 @@ Fork: https://github.com/mega-group/fivepd-json/tree/gh-pages -> edit the callou
   "shortName": "",
   "description": "",
   "responseCode": 2,
+  "startDistance": 200f,
   "autoEnd": true,
 
   // Only one of the two below should be used. Leave both empty for a random spawn location.

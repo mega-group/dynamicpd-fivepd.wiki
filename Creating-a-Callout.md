@@ -17,51 +17,111 @@ Fork: https://github.com/mega-group/fivepd-json/tree/gh-pages -> edit the callou
 {
   "shortName": "",
   "description": "",
-  "responseCode": 2,
-  "startDistance": 200,
-  "autoEnd": true,
-
-  // Only one of the two below should be used. Leave both empty for a random spawn location.
-  "location": {
-    "x": 0.0,
-    "y": 0.0,
-    "z": 0.0
-  },
-
-  "locations": [
-    {
-      "x": 0.0,
-      "y": 0.0,
-      "z": 0.0
-    }
-    // Add more if needed
-  ],
-
-  "pedModel": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
-  "weapon": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
-  "behavior": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
-  "vehicleModel": "", // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
-  "heading": 0.0, // ONLY IF YOU ARE NOT USING THE "SUSPECTS" ARRAY
-
+  "responseCode": 0,
+  "weapon": "",
+  "pedModel": "",
+  "behavior": "",
+  "vehicleModel": "",
+  "heading": 0.0,
+  "autoEnd": false,
+  "startDistance": 0.0,
+  "debug": false,
   "suspects": [
     {
       "pedModel": "",
       "weapon": "",
       "vehicleModel": "",
       "heading": 0.0,
-      "behavior": ""
+      "behavior": "",
+      "pursuit": false,
+      "vehicleId": "",
+      "seatIndex": 0,
+      "excludeFromTrafficStop": false,
+      "questions": [
+        {
+          "question": null,
+          "answers": null
+        }
+      ],
+      "vehicleData": {
+        "items": [
+          {
+            "Name": "",
+            "IsIllegal": false
+          }
+        ],
+        "licensePlate": "",
+        "insurance": false,
+        "registration": false
+      },
+      "PedData": {
+        "firstName": "",
+        "lastName": "",
+        "dateOfBirth": "",
+        "warrant": "",
+        "address": "",
+        "gender": "",
+        "age": 0,
+        "bloodAlcoholLevel": 0.0,
+        "usedDrugs": [],
+        "driverLicense": {
+          "expiration": "",
+          "licenseStatus": ""
+        },
+        "weaponLicense": {
+          "expiration": "",
+          "licenseStatus": ""
+        },
+        "huntingLicense": {
+          "expiration": "",
+          "licenseStatus": ""
+        },
+        "fishingLicense": {
+          "expiration": "",
+          "licenseStatus": ""
+        },
+        "items": [
+          {
+            "Name": "",
+            "IsIllegal": false
+          }
+        ],
+        "violations": [
+          {
+            "Offence": "",
+            "Charge": ""
+          }
+        ]
+      }
     }
-    // Add more suspects if needed
   ],
-
   "victims": [
     {
       "pedModel": "",
-      "heading": 0.0,
-      "weapon": "",
-      "animation": ""
+      "behavior": ""
     }
-    // Add more victims if needed
+  ],
+  "location": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "mode": ""
+  },
+  "locations": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "mode": ""
+    }
+  ],
+  "questions": [
+    {
+      "question": "",
+      "answers": [
+        ""
+      ]
+    }
   ]
 }
 ```

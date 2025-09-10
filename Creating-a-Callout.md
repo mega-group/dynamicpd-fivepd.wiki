@@ -31,8 +31,11 @@ Fork: https://github.com/mega-group/fivepd-json/tree/gh-pages -> edit the callou
   "suspects": [
     {
       "pedModel": "",
+      "hasBlip": "",
+      "blipColor": "",
       "weapon": "",
       "vehicleModel": "",
+      "vehiclehasBlip": "",
       "heading": 0.0,
       "behavior": "",
       "pursuit": false,

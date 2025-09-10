@@ -1,3 +1,7 @@
+`version` = The current version of your callout **This isn't required**
+
+`updateURL` = The updater will make a request to this URL to get the version of the callout. This is best used with a github raw url with a file that contains `version = "0.1.1"` (or whatever version you would like to use)
+
 `shortName` = The callout name this will be displayed in the callout box
 
 `description` = The description of the callout

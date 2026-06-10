@@ -31,6 +31,8 @@ Fork: https://github.com/mega-group/fivepd-json/tree/gh-pages -> edit the callou
   "autoEnd": false,
   "startDistance": 0.0,
   "debug": false,
+  "printToConsole": false,
+  "debugToConsole": false,
   "suspects": [
     {
       "pedModel": "",

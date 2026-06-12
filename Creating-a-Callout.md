@@ -17,6 +17,7 @@ Fork: https://github.com/mega-group/fivepd-json/tree/gh-pages -> edit the callou
 {
   "version": "",
   "updateURL": "",
+  "downloadURL": "",
   "shortName": "",
   "description": "",
   "responseCode": 0,
